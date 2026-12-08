@@ -435,7 +435,7 @@ if (canHover && !reduceMotion) {
 
 /* --- Typewriter --- */
 const roles = [
-    "Scalable ML Systems",
+    "Agentic Search & RAG",
     "AI Agent Evaluations",
     "Production MLOps",
     "Distributed Training Pipelines",
@@ -490,7 +490,7 @@ const TERM_COMMANDS = {
     skills: 'Python · PyTorch · Ray · Kubernetes · MLflow · DVC · Terraform ·\nArgo · CLIP · ElasticSearch · FastAPI · Azure · AWS · GCP · Docker',
     projects: 'Sentinel-Edge AI (Qualcomm Track, air-gapped NPU security auditor)\nCode Runtime Complexity Prediction (Springer 2023, 96% accuracy)\nMLOps POC for Pedestrian Detection (DVC + MLflow + Detectron2)\nType "exit" and scroll to Projects for the full list.',
     contact: 'email    : nikhiladyapak31@gmail.com\nlinkedin : linkedin.com/in/nikhil-adyapak\ngithub   : github.com/NikhilAdyapak',
-    hire: '🟢 Status: ACTIVELY INTERVIEWING\nSeeking 2027 full-time roles (available June 2027).\nMLE · ML Systems · Software · MLOps · Data Science.\nType "contact" for coordinates. Let\'s talk.',
+    hire: '🟢 Status: ACTIVELY INTERVIEWING\nSeeking 2027 full-time roles (available June 2027).\nAI Engineer, ML Engineer, Software Engineer (AI/ML, MLOps,\nBackend, Cloud, SRE), Data Scientist or Data Engineer.\nType "contact" for coordinates. Let\'s talk.',
     sudo: 'Nice try. Permission granted anyway, I like the initiative. 😄',
     whoami: 'recruiter@dream-company (hopefully)',
     ls: 'about.md  experience/  projects/  skills.json  resume.pdf  hire-me.txt'
@@ -734,6 +734,6 @@ if (yearEl) yearEl.textContent = new Date().getFullYear();
 console.log(
     '%c👀 Inspecting the page? There\'s a terminal in the bottom-left corner.\n' +
     'Hand-built with vanilla HTML/CSS/JS, no frameworks.\n' +
-    'Hiring for ML systems / MLOps? nikhiladyapak31@gmail.com',
+    'Hiring for AI/ML? nikhiladyapak31@gmail.com',
     'color: #58a6ff; font-family: monospace; font-size: 12px; line-height: 1.7;'
 );

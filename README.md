@@ -1,10 +1,10 @@
 # Nikhil Adyapak - Portfolio Website
 
-Website version 5.8.2
+Website version 5.9.0
 
 > Live site: [nikhiladyapak.github.io](https://nikhiladyapak.github.io/)
 
-Source for my personal portfolio. It covers my work in ML Systems, MLOps, and Data Science, along with my projects and publications.
+Source for my personal portfolio. It covers my work as a software engineer in AI/ML, along with my projects and publications.
 
 ## Tech stack
 * Plain HTML5, CSS3, and vanilla JavaScript (no frameworks, no build step)
